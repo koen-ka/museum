@@ -135,6 +135,7 @@ footer {
     --50px-rem: 3.125rem;
     --55px-rem: 3.438rem;
     --60px-rem: 3.75rem;
+    --62px-rem: 3.875rem;
     --64px-rem: 4rem;
     --75px-rem: 4.688rem;
 
@@ -624,8 +625,8 @@ footer {
 /* slider after-before pictures */
 .section-explore-picture {
     position: relative;
-    width: 100vw;
-    height: 100vh;
+    width: 94vw;
+    height: 73vh;
     padding-top: 14px;
     overflow: hidden;
 }
@@ -1155,7 +1156,7 @@ footer {
 }
 
 .footer-social {
-    max-width: 340px;
+    width: 340px;
     margin-top: 105px;
 }
 
@@ -1232,8 +1233,8 @@ footer {
     width: 50px;
     height: 50px;
     position: fixed;
-    bottom: 5%;
-    right: 5%;
+    bottom: 10%;
+    right: 10%;
     border-radius: 100%;
     background-color: var(--font-gold);
     color: white;

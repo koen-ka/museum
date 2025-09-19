@@ -201,6 +201,10 @@
         margin-bottom: var(--spacing);
     }
 
+    .card-item:nth-last-child(n + 3) {
+        margin-bottom: var(--spacing);
+    }
+
     .card-item:hover .devider-card {
         width: 100%;
     }
@@ -233,8 +237,14 @@
 
     /* --------------------------------explore 1024px-------------------------- */
 
+    .section-explore-text {
+        margin-bottom: var(--62px-rem);
+        margin-right: 0;
+    }
+
     .section-explore {
         max-height: 1149px;
+        padding-bottom: var(--60px-rem);
     }
 
     .devider-explore {
@@ -260,6 +270,12 @@
 
     .section-explore-picture {
         margin: 0 auto;
+    }
+
+    .section-explore-picture {
+        position: relative;
+        width: 70vw;
+        height: 52vh;
     }
 
     /* --------------------------------video 1024px-------------------------- */
@@ -495,6 +511,12 @@
     .footer-social {
         margin-top: 100px;
     }
+
+
+    .btn-up {
+        bottom: 5%;
+        right: 5%;
+    }
 }
 
 @media (max-width: 768px) {
@@ -685,11 +707,14 @@
 
     .section-explore-text {
         width: 100%;
+        margin-bottom: 0;
     }
 
-    /* .section-explore-picture {
-        height: 705px;
-    } */
+    .section-explore-picture {
+        width: 94vw;
+        height: 100vh;
+        padding-top: 0;
+    }
 
     .section-explore-picture img {
         width: 100%;
@@ -985,12 +1010,31 @@
         height: 368px;
     }
 
-    .explore-slider svg{
+    .explore-slider svg {
         height: 368px;
     }
 
     /* --------------------------------video 420px-------------------------- */
+    .section-video {
+        padding-bottom: 0;
+    }
+
+    .video-preview {
+        height: 101px;
+        flex-wrap: nowrap;
+    }
+
+    .video-preview iframe {
+        width: 180px;
+        height: 101px;
+    }
+
     /* --------------------------------gallery 420px-------------------------- */
+
+    .section-gallery-pic-group img {
+        max-width: 178px;
+    }
+
     /* --------------------------------tickets 420px-------------------------- */
     .section-tickets-content {
         /* align-items: center; */
@@ -1039,11 +1083,22 @@
 
 
     /* --------------------------------contacts 420px-------------------------- */
+
+    .section-contacts {
+        margin-bottom: 0;
+    }
+
+    .section-contacts-map {
+        width: 100%;
+        height: auto;
+    }
+
     /* --------------------------------footer 420px-------------------------- */
 
     .footer-group {
         padding-top: var(--40px-rem);
         padding-bottom: var(--40px-rem);
+        height: 296px;
     }
 
     .logo-group-footer {
@@ -1066,14 +1121,51 @@
     }
 
     .nav-list-footer {
-        width: 100%;
+        max-width: 380px;
         height: 68px;
-
+        gap: 29px;
         margin-bottom: 0;
+        align-items: flex-start;
+        column-gap: 87px;
     }
 
     .nav-item-footer:nth-child(3) {
         margin-right: 0;
+    }
+
+    .nav-item-footer {
+        margin-bottom: 0;
+    }
+
+    .nav-item-footer a {
+        font-size: 16px;
+    }
+
+    .footer-social {
+
+        width: 100vw;
+        margin-left: 0;
+        margin-top: 0;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .footer-social-list {
+        width: 260px;
+    }
+
+    .footer-info {
+        font-size: 16px;
+    }
+
+    .footer-link-rss {
+        display: none;
+    }
+
+    .btn-up {
+        bottom: 12%;
+        right: 10%;
     }
 
 }
