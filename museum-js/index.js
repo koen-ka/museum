@@ -1,7 +1,14 @@
 import ExploreSlider from "./src/explore-slider.js";
-ExploreSlider()
 import BtnUp from "./src/btn-up.js";
+import Modal from "./src/modal.js";
+
+ExploreSlider()
 BtnUp()
+Modal({
+  modal: 'modal-container',
+  btnOpen: 'btn-buy-tickets'
+});
+ 
 /* -----------------------------------BURGER MENU----------------------------------------- */
 const header = document.querySelector(".header");
 const welcome = document.querySelector(".section-welcome");
